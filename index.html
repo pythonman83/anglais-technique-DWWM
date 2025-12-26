@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Entraînement au questionnaire d'anglais technique DWWM - Épreuves chronométrées de 30 minutes - 70h de formation - Niveau B1 CECRL - Questions QCM et vocabulaire technique du développement web">
+    <meta name="keywords" content="anglais technique, DWWM, développeur web, formation, QCM, questionnaire, B1, CECRL, vocabulaire technique, développement web, MODE 83">
+    <meta name="author" content="MODE 83 - Jean-Claude">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1a0a2e">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Anglais Technique DWWM | Épreuves Chronométrées 30min">
+    <meta property="og:description" content="Entraînement au questionnaire d'anglais technique DWWM avec timer de 30 minutes - 70h de formation niveau B1 CECRL">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://votre-domaine.fr/">
+    <meta property="og:image" content="https://votre-domaine.fr/preview.jpg">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="MODE 83 - Anglais Technique DWWM">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Anglais Technique DWWM | Épreuves Chronométrées">
+    <meta name="twitter:description" content="Entraînement au questionnaire d'anglais technique DWWM - Timer 30min - Niveau B1 CECRL">
+    <meta name="twitter:image" content="https://votre-domaine.fr/preview.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://votre-domaine.fr/">
+    
+    
+    <!-- Bootstrap 5.3.0 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <title>Anglais technique DWWM | Épreuves chronométrées 30min</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        /* Tout le code CSS se trouve dans le fichier styles.css */
+    </style>
+</head>
+<body>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Animated Background -->
+    <div class="bg-animated"></div>
+
+    <!-- Timer Fixed -->
+    <div class="timer-fixed" id="timerBox">
+        <div class="timer-label">Temps restant</div>
+        <div class="timer-value" id="timerDisplay">30:00</div>
+        <div class="timer-controls">
+            <button class="timer-btn start" id="startBtn" onclick="startTimer()" aria-label="Bouton pour démarer le chronomètre">
+                <i class="bi bi-play-fill"></i>
+            </button>
+            <button class="timer-btn pause" id="pauseBtn" onclick="pauseTimer()" style="display: none;" aria-label="Bouton pour mettre en pause le chronomètre">
+                <i class="bi bi-pause-fill"></i>
+            </button>
+            <button class="timer-btn reset" onclick="resetTimer()" aria-label="Bouton pour réinitialiser le chronomètre">
+                <i class="bi bi-arrow-counterclockwise"></i>
+            </button>
+        </div>
+    </div>
+    <!-- Timer Fixed -->
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-translate"></i>
+                Anglais technique DWWM
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list" style="font-size: 1.5rem; color: var(--text-light);"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#epreuves">Épreuves</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#vocabulaire">Vocabulaire</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section bannière de la page -->
+    <section class="hero-section" id="accueil">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="hero-badge" style="font-size: 1.2rem;">
+                        <i class="bi bi-stopwatch"></i>
+                        Épreuve chronométrée • 30 minutes • Format examen officiel
+                    </div>
+                    <h1 class="hero-title">
+                        Entraînement<br>
+                        <span class="gradient-text">Questionnaire professionnel</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        5 épreuves complètes au format examen avec documentation technique en anglais, <br> 
+                        2 questions fermées (français) et 2 questions ouvertes (anglais). <br>
+                        Chaque réponse est expliquée en détail pour comprendre pourquoi elle est correcte ou incorrecte.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="#epreuves" class="btn btn-gradient" style="font-size: 1.2rem;">
+                            <i class="bi bi-play-circle me-2"></i>Commencer l'entraînement
+                        </a>
+                        <a href="#vocabulaire" class="btn btn-outline-custom" style="font-size: 1.2rem;">
+                            <i class="bi bi-book me-2"></i>Vocabulaire
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-none d-lg-block">
+                    <div class="glass-card text-center">
+                        <h2 class="mb-3" style="font-size: 1.4rem;"><i class="bi bi-info-circle me-2" style="color: var(--accent-purple);"></i>Format examen</h2>
+                        <div class="row g-2 mb-3">
+                            <div class="col-6">
+                                <div class="p-2 rounded" style="background: rgba(59, 130, 246, 0.15);">
+                                    <div class="h4 fw-bold mb-0" style="color: var(--accent-blue);">2</div>
+                                    <small class="text-white">QCM (FR)</small>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-2 rounded" style="background: rgba(16, 185, 129, 0.15);">
+                                    <div class="h4 fw-bold mb-0" style="color: var(--accent-green);">2</div>
+                                    <small class="text-white">Ouvertes (EN)</small>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-white small mb-0" style="font-size: 1.1rem;">
+                            <i class="bi bi-clock me-1"></i>30 min • Sans internet • Document technique EN
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section bannière de la page -->
+
+    <!-- Épreuves Section -->
+    <section class="section" id="epreuves">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.2rem;"><i class="bi bi-file-earmark-text me-1"></i>Entraînement</span>
+                <h2 class="section-title">5 épreuves types chronométrées</h2>
+                <p class="text-white" style="font-size: 1.2rem;">Cliquez sur "Vérifier ma réponse" pour voir les explications détaillées, puis "Fermer" pour masquer</p>
+            </div>
+
+            <!-- Tabs -->
+            <ul class="nav nav-tabs-custom justify-content-center" id="examTabs" role="tablist">
+                <li class="nav-item" role="presentation" style="font-size: 1.3rem;">
+                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#exam1" type="button" aria-label="Bouton REST API">
+                        <i class="bi bi-1-circle me-1"></i>REST API
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation" style="font-size: 1.3rem;">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#exam2" type="button" aria-label="Bouton MySQL">
+                        <i class="bi bi-2-circle me-1"></i>MySQL
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation" style="font-size: 1.3rem;">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#exam3" type="button" aria-label="Bouton Git">
+                        <i class="bi bi-3-circle me-1"></i>Git
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation" style="font-size: 1.3rem;">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#exam4" type="button" aria-label="Bouton JavaScript">
+                        <i class="bi bi-4-circle me-1"></i>JavaScript
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation" style="font-size: 1.3rem;">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#exam5" type="button" aria-label="Bouton Security">
+                        <i class="bi bi-5-circle me-1"></i>Security
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="examTabsContent">
+                
+                <!-- ==================== EXAM 1: REST API ==================== -->
+                <div class="tab-pane fade show active" id="exam1" role="tabpanel">
+                    <div class="exam-card fade-in">
+                        <div class="exam-header" style="font-size: 1.4rem;">
+                            <div class="exam-title">
+                                <i class="bi bi-hdd-network" style="color: var(--accent-purple);"></i>
+                                Épreuve 1 : REST API documentation
+                            </div>
+                            <span class="exam-badge">30 minutes</span>
+                        </div>
+                        <div class="exam-body">
+                            <!-- Document Technique -->
+                            <div class="tech-document">
+                                <h3>📄 RESTful API best practices</h3>
+                                <p>
+                                    A <strong>RESTful API</strong> (Representational State Transfer) is an architectural style for designing networked applications. 
+                                    REST uses HTTP requests to perform <code>CRUD</code> operations (Create, Read, Update, Delete) on resources.
+                                </p>
+                                <p><strong>Key principles of REST:</strong></p>
+                                <ul>
+                                    <li><strong>Stateless:</strong> Each request from client to server must contain all the information needed to understand and process the request. The server should not store any client context between requests.</li>
+                                    <li><strong>Resource-based:</strong> Resources are identified by URIs (Uniform Resource Identifiers). For example, <code>/api/users/42</code> identifies a specific user.</li>
+                                    <li><strong>HTTP Methods:</strong> Use appropriate HTTP verbs: <code>GET</code> for reading, <code>POST</code> for creating, <code>PUT</code> or <code>PATCH</code> for updating, and <code>DELETE</code> for removing resources.</li>
+                                    <li><strong>Status Codes:</strong> Return meaningful HTTP status codes. <code>200 OK</code> for successful requests, <code>201 Created</code> for resource creation, <code>404 Not Found</code> when a resource doesn't exist, and <code>500 Internal Server Error</code> for server-side issues.</li>
+                                </ul>
+                                <p>
+                                    <strong>Authentication</strong> is typically handled using <code>JWT</code> (JSON Web Tokens) or <code>OAuth 2.0</code>. 
+                                    Always use <code>HTTPS</code> to encrypt data in transit and prevent man-in-the-middle attacks.
+                                </p>
+                                <pre><code>// Example: Fetching users with authentication
+fetch('https://api.example.com/users', {
+    method: 'GET',
+    headers: {
+        'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIs...',
+        'Content-Type': 'application/json'
+    }
+})
+.then(response => response.json())
+.then(data => console.log(data));</code></pre>
+                            </div>
+
+                            <!-- Questions -->
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="question-type french" style="font-size: 1.2rem;">
+                                        <i class="bi bi-flag"></i>
+                                        Questions fermées (réponses en français)
+                                    </div>
+                                    
+                                    <!-- Question 1 -->
+                                    <div class="question-item" id="q1-1">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">1</span>
+                                            <span class="question-text">Selon le document, que signifie le principe "Stateless" dans une API REST ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q1-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">Le serveur ne peut pas traiter les requêtes</span>
+                                            </div>
+                                            <div class="choice" data-question="q1-1" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">Chaque requête doit contenir toutes les informations nécessaires, le serveur ne stocke pas le contexte client</span>
+                                            </div>
+                                            <div class="choice" data-question="q1-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">Les données sont stockées localement sur le client</span>
+                                            </div>
+                                            <div class="choice" data-question="q1-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">L'API ne nécessite pas d'authentification</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q1-1" onclick="checkAnswer('q1-1')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q1-1" onclick="closeAnswer('q1-1')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q1-1">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse B : CORRECTE</h6>
+                                                <p class="mb-0">Le document dit explicitement : <em>"Each request from client to server must contain all the information needed to understand and process the request. The server should not store any client context between requests."</em></p>
+                                                <p class="mb-0 mt-2"><strong>Stateless</strong> signifie littéralement "sans état" - le serveur ne conserve aucune information sur les requêtes précédentes du client.</p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres réponses sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A. "Le serveur ne peut pas traiter les requêtes"</strong><br>
+                                                    <span class="text-muted">Faux. Stateless ne signifie pas que le serveur est incapable de traiter les requêtes. Il les traite normalement, mais sans mémoriser le contexte entre les requêtes.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>C. "Les données sont stockées localement sur le client"</strong><br>
+                                                    <span class="text-muted">Faux. Stateless concerne le comportement du serveur (ne pas stocker le contexte), pas le stockage côté client. Le client peut stocker des données (cookies, localStorage), mais ce n'est pas lié au principe stateless.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>D. "L'API ne nécessite pas d'authentification"</strong><br>
+                                                    <span class="text-muted">Faux. Le document mentionne que l'authentification est gérée via JWT ou OAuth 2.0. Stateless ne signifie pas "sans authentification" mais "sans état serveur" - le token d'authentification est envoyé avec chaque requête.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Question 2 -->
+                                    <div class="question-item" id="q1-2">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">2</span>
+                                            <span class="question-text">Quel code HTTP doit être retourné lors de la création réussie d'une ressource ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q1-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">200 OK</span>
+                                            </div>
+                                            <div class="choice" data-question="q1-2" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">201 Created</span>
+                                            </div>
+                                            <div class="choice" data-question="q1-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">404 Not Found</span>
+                                            </div>
+                                            <div class="choice" data-question="q1-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">500 Internal Server Error</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q1-2" onclick="checkAnswer('q1-2')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q1-2" onclick="closeAnswer('q1-2')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q1-2">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse B : CORRECTE</h6>
+                                                <p class="mb-0">Le document indique clairement : <em>"201 Created for resource creation"</em>.</p>
+                                                <p class="mb-0 mt-2">Le code <strong>201 Created</strong> est spécifiquement conçu pour indiquer qu'une nouvelle ressource a été créée avec succès suite à une requête POST.</p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres réponses sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A. "200 OK"</strong><br>
+                                                    <span class="text-muted">Partiellement incorrect. 200 OK indique une requête réussie de manière générale (typiquement GET), mais ne signale pas spécifiquement qu'une nouvelle ressource a été créée. Pour une création, 201 est plus précis et informatif.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>C. "404 Not Found"</strong><br>
+                                                    <span class="text-muted">Totalement incorrect. 404 indique que la ressource demandée n'existe pas. C'est un code d'erreur client, pas un code de succès.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>D. "500 Internal Server Error"</strong><br>
+                                                    <span class="text-muted">Totalement incorrect. 500 indique une erreur côté serveur. C'est le code d'erreur serveur générique, jamais utilisé pour indiquer un succès.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-6">
+                                    <div class="question-type english" style="font-size: 1.2rem;">
+                                        <i class="bi bi-globe"></i>
+                                        Open questions (answers in English)
+                                    </div>
+                                    
+                                    <!-- Question 3 (Open) -->
+                                    <div class="question-item" id="q1-3">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">3</span>
+                                            <span class="question-text">What HTTP method should be used to update an existing resource? Explain briefly.</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q1-3" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q1-3" onclick="showExpectedAnswer('q1-3')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q1-3" onclick="closeAnswer('q1-3')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q1-3">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue (Expected Answer)
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                <strong>PUT</strong> or <strong>PATCH</strong> should be used to update an existing resource. 
+                                                PUT is used for <strong>complete replacement</strong> of the resource (you send the entire updated object), 
+                                                while PATCH is used for <strong>partial updates</strong> (you send only the fields that need to change).
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés à inclure :</h6>
+                                                <ul>
+                                                    <li>Mentionner <strong>PUT</strong> et/ou <strong>PATCH</strong></li>
+                                                    <li>Expliquer la différence : PUT = remplacement complet, PATCH = mise à jour partielle</li>
+                                                    <li>Optionnel : donner un exemple d'URL comme <code>PUT /api/users/42</code></li>
+                                                </ul>
+                                            </div>
+                                            <div class="alert alert-info mt-3 mb-0">
+                                                <i class="bi bi-info-circle me-2"></i>
+                                                <strong>Source dans le document :</strong> "Use appropriate HTTP verbs: [...] PUT or PATCH for updating"
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Question 4 (Open) -->
+                                    <div class="question-item" id="q1-4">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">4</span>
+                                            <span class="question-text">Why is HTTPS important for REST APIs according to the document?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q1-4" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q1-4" onclick="showExpectedAnswer('q1-4')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q1-4" onclick="closeAnswer('q1-4')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q1-4">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue (Expected Answer)
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                HTTPS is important because it <strong>encrypts data in transit</strong> and <strong>prevents man-in-the-middle attacks</strong>. 
+                                                This ensures that sensitive information like authentication tokens (JWT) and user data cannot be intercepted or modified by malicious actors during transmission.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés à inclure :</h6>
+                                                <ul>
+                                                    <li><strong>Encrypt data in transit</strong> (chiffre les données en transit)</li>
+                                                    <li><strong>Prevent man-in-the-middle attacks</strong> (prévient les attaques MITM)</li>
+                                                    <li>Optionnel : mentionner la protection des tokens JWT</li>
+                                                </ul>
+                                            </div>
+                                            <div class="alert alert-info mt-3 mb-0">
+                                                <i class="bi bi-info-circle me-2"></i>
+                                                <strong>Source dans le document :</strong> "Always use HTTPS to encrypt data in transit and prevent man-in-the-middle attacks."
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== EXAM 2: MySQL ==================== -->
+                <div class="tab-pane fade" id="exam2" role="tabpanel">
+                    <div class="exam-card fade-in">
+                        <div class="exam-header">
+                            <div class="exam-title">
+                                <i class="bi bi-database" style="color: var(--accent-cyan);"></i>
+                                Épreuve 2 : MySQL Query optimization
+                            </div>
+                            <span class="exam-badge">30 minutes</span>
+                        </div>
+                        <div class="exam-body">
+                            <div class="tech-document">
+                                <h5>📄 MySQL Query optimization guide</h5>
+                                <p>
+                                    <strong>MySQL</strong> is an open-source relational database management system (RDBMS) that uses 
+                                    Structured Query Language (SQL) for managing and manipulating data. Proper query optimization 
+                                    is essential for maintaining application performance.
+                                </p>
+                                <p><strong>Index Optimization:</strong></p>
+                                <ul>
+                                    <li><strong>Primary Keys:</strong> Always define a primary key for each table. MySQL automatically creates a clustered index on the primary key.</li>
+                                    <li><strong>Foreign Keys:</strong> Index foreign key columns to speed up JOIN operations between related tables.</li>
+                                    <li><strong>Composite Indexes:</strong> Create indexes on multiple columns when queries frequently filter on those columns together. The order of columns matters.</li>
+                                </ul>
+                                <p><strong>Query Best Practices:</strong></p>
+                                <ul>
+                                    <li>Avoid using <code>SELECT *</code> in production. Instead, specify only the columns you need.</li>
+                                    <li>Use <code>EXPLAIN</code> to analyze query execution plans and identify bottlenecks.</li>
+                                    <li>Implement <strong>prepared statements</strong> to prevent SQL injection attacks and improve performance through query caching.</li>
+                                    <li>Use <code>LIMIT</code> when retrieving large datasets to reduce memory usage.</li>
+                                </ul>
+                                <pre><code>-- Example: Optimized query with proper indexing
+CREATE INDEX idx_user_email ON users(email);
+CREATE INDEX idx_orders_user ON orders(user_id, created_at);
+
+-- Using prepared statement in PHP
+$stmt = $pdo->prepare("SELECT id, name, email FROM users WHERE status = ?");
+$stmt->execute(['active']);</code></pre>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="question-type french" style="font-size: 1.2rem;">
+                                        <i class="bi bi-flag"></i>
+                                        Questions fermées (réponses en français)
+                                    </div>
+                                    
+                                    <!-- Question 1 -->
+                                    <div class="question-item" id="q2-1">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">1</span>
+                                            <span class="question-text">Pourquoi faut-il éviter d'utiliser SELECT * en production selon le document ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q2-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">Parce que la syntaxe est incorrecte en MySQL</span>
+                                            </div>
+                                            <div class="choice" data-question="q2-1" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">Pour optimiser les performances en ne récupérant que les colonnes nécessaires</span>
+                                            </div>
+                                            <div class="choice" data-question="q2-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">Parce que MySQL ne supporte pas cette commande</span>
+                                            </div>
+                                            <div class="choice" data-question="q2-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">Pour des raisons de sécurité uniquement</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q2-1" onclick="checkAnswer('q2-1')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q2-1" onclick="closeAnswer('q2-1')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q2-1">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse B : CORRECTE</h6>
+                                                <p class="mb-0">Le document indique : <em>"Avoid using SELECT * in production. Instead, specify only the columns you need."</em></p>
+                                                <p class="mb-0 mt-2">Récupérer toutes les colonnes (<code>SELECT *</code>) consomme plus de mémoire, de bande passante et de temps de traitement que nécessaire. En production, il faut optimiser chaque requête.</p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres réponses sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A. "La syntaxe est incorrecte en MySQL"</strong><br>
+                                                    <span class="text-muted">Faux. <code>SELECT *</code> est une syntaxe SQL parfaitement valide et fonctionne dans MySQL. Le problème est la performance, pas la syntaxe.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>C. "MySQL ne supporte pas cette commande"</strong><br>
+                                                    <span class="text-muted">Faux. MySQL supporte parfaitement <code>SELECT *</code>. C'est juste une mauvaise pratique en production pour des raisons de performance.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>D. "Pour des raisons de sécurité uniquement"</strong><br>
+                                                    <span class="text-muted">Partiellement vrai mais pas la raison principale citée dans le document. La sécurité peut être une préoccupation secondaire (exposer moins de données), mais le document parle explicitement de spécifier les colonnes nécessaires pour l'optimisation.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Question 2 -->
+                                    <div class="question-item" id="q2-2">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">2</span>
+                                            <span class="question-text">Quel outil MySQL permet d'analyser les plans d'exécution des requêtes ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q2-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">DESCRIBE</span>
+                                            </div>
+                                            <div class="choice" data-question="q2-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">SHOW</span>
+                                            </div>
+                                            <div class="choice" data-question="q2-2" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">EXPLAIN</span>
+                                            </div>
+                                            <div class="choice" data-question="q2-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">ANALYZE</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q2-2" onclick="checkAnswer('q2-2')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q2-2" onclick="closeAnswer('q2-2')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q2-2">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse C : CORRECTE</h6>
+                                                <p class="mb-0">Le document indique explicitement : <em>"Use EXPLAIN to analyze query execution plans and identify bottlenecks."</em></p>
+                                                <p class="mb-0 mt-2"><code>EXPLAIN</code> montre comment MySQL exécute une requête : quels index sont utilisés, combien de lignes sont examinées, l'ordre des tables dans les JOIN, etc.</p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres réponses sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A. "DESCRIBE"</strong><br>
+                                                    <span class="text-muted">Faux. <code>DESCRIBE</code> (ou <code>DESC</code>) affiche la structure d'une table (colonnes, types, clés), pas le plan d'exécution d'une requête.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>B. "SHOW"</strong><br>
+                                                    <span class="text-muted">Faux. <code>SHOW</code> est utilisé pour afficher des métadonnées (SHOW TABLES, SHOW DATABASES, SHOW INDEX), pas pour analyser les plans d'exécution.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>D. "ANALYZE"</strong><br>
+                                                    <span class="text-muted">Faux. <code>ANALYZE TABLE</code> met à jour les statistiques de table que l'optimiseur utilise, mais ne montre pas le plan d'exécution d'une requête spécifique.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-6">
+                                    <div class="question-type english" style="font-size: 1.2rem;">
+                                        <i class="bi bi-globe"></i>
+                                        Open questions (answers in English)
+                                    </div>
+                                    
+                                    <!-- Question 3 -->
+                                    <div class="question-item" id="q2-3">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">3</span>
+                                            <span class="question-text">What are the two main benefits of using prepared statements according to the document?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q2-3" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q2-3" onclick="showExpectedAnswer('q2-3')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q2-3" onclick="closeAnswer('q2-3')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q2-3">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue (Expected Answer)
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                Prepared statements provide two main benefits:<br><br>
+                                                <strong>1) Security:</strong> They <strong>prevent SQL injection attacks</strong> by separating SQL code from user data. The database treats user input as data, not as executable SQL code.<br><br>
+                                                <strong>2) Performance:</strong> They <strong>improve performance through query caching</strong>. The query plan is compiled once and can be reused for multiple executions with different parameters.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés à inclure :</h6>
+                                                <ul>
+                                                    <li><strong>Prevent SQL injection attacks</strong> (sécurité)</li>
+                                                    <li><strong>Improve performance through query caching</strong> (performance)</li>
+                                                    <li>Les deux avantages doivent être mentionnés</li>
+                                                </ul>
+                                            </div>
+                                            <div class="alert alert-info mt-3 mb-0">
+                                                <i class="bi bi-info-circle me-2"></i>
+                                                <strong>Source :</strong> "Implement prepared statements to prevent SQL injection attacks and improve performance through query caching."
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Question 4 -->
+                                    <div class="question-item" id="q2-4">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">4</span>
+                                            <span class="question-text">Why should you create indexes on foreign key columns?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q2-4" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q2-4" onclick="showExpectedAnswer('q2-4')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q2-4" onclick="closeAnswer('q2-4')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q2-4">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue (Expected Answer)
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                You should create indexes on foreign key columns to <strong>speed up JOIN operations between related tables</strong>.<br><br>
+                                                Without an index on the foreign key column, MySQL must perform a <strong>full table scan</strong> when joining tables, which is very slow for large datasets. With an index, MySQL can quickly locate the matching rows.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés à inclure :</h6>
+                                                <ul>
+                                                    <li><strong>Speed up JOIN operations</strong> (accélérer les jointures)</li>
+                                                    <li>Optionnel : mentionner "full table scan" évité</li>
+                                                    <li>Optionnel : mentionner "related tables" (tables liées)</li>
+                                                </ul>
+                                            </div>
+                                            <div class="alert alert-info mt-3 mb-0">
+                                                <i class="bi bi-info-circle me-2"></i>
+                                                <strong>Source :</strong> "Index foreign key columns to speed up JOIN operations between related tables."
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== EXAM 3: Git ==================== -->
+                <div class="tab-pane fade" id="exam3" role="tabpanel">
+                    <div class="exam-card fade-in">
+                        <div class="exam-header">
+                            <div class="exam-title">
+                                <i class="bi bi-git" style="color: var(--accent-orange);"></i>
+                                Épreuve 3 : Git Version Control
+                            </div>
+                            <span class="exam-badge">30 minutes</span>
+                        </div>
+                        <div class="exam-body">
+                            <div class="tech-document">
+                                <h5>📄 Git Branching Strategy Guide</h5>
+                                <p>
+                                    <strong>Git</strong> is a distributed version control system that allows multiple developers to work 
+                                    on the same codebase simultaneously. Understanding branching strategies is crucial for 
+                                    effective team collaboration.
+                                </p>
+                                <p><strong>Common Branch Types:</strong></p>
+                                <ul>
+                                    <li><strong>main/master:</strong> The primary branch containing production-ready code. Never commit directly to this branch.</li>
+                                    <li><strong>develop:</strong> Integration branch for features. Contains the latest development changes.</li>
+                                    <li><strong>feature/*:</strong> Branches created for new features. Named like <code>feature/user-authentication</code>.</li>
+                                    <li><strong>hotfix/*:</strong> Emergency fixes for production bugs. Created from main and merged back to both main and develop.</li>
+                                </ul>
+                                <p><strong>Pull Request Workflow:</strong></p>
+                                <p>
+                                    A <strong>pull request</strong> (PR) is a method of submitting contributions to a project. 
+                                    When you create a PR, you're asking the repository maintainers to <em>pull</em> your changes 
+                                    into their branch. PRs enable <strong>code review</strong>, ensuring code quality and knowledge sharing.
+                                </p>
+                                <pre><code># Creating a feature branch
+git checkout -b feature/login-form
+
+# Making changes and committing
+git add .
+git commit -m "Add login form validation"
+
+# Pushing to remote
+git push origin feature/login-form
+
+# After PR is approved and merged
+git checkout main
+git pull origin main
+git branch -d feature/login-form</code></pre>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="question-type french" style="font-size: 1.2rem;">
+                                        <i class="bi bi-flag"></i>
+                                        Questions fermées (réponses en français)
+                                    </div>
+                                    
+                                    <div class="question-item" id="q3-1">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">1</span>
+                                            <span class="question-text">Selon le document, à partir de quelle branche doit-on créer un hotfix ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q3-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">develop</span>
+                                            </div>
+                                            <div class="choice" data-question="q3-1" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">main</span>
+                                            </div>
+                                            <div class="choice" data-question="q3-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">feature</span>
+                                            </div>
+                                            <div class="choice" data-question="q3-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">release</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q3-1" onclick="checkAnswer('q3-1')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q3-1" onclick="closeAnswer('q3-1')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q3-1">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse B : CORRECTE</h6>
+                                                <p class="mb-0">Le document précise : <em>"hotfix/*: Emergency fixes for production bugs. Created from main and merged back to both main and develop."</em></p>
+                                                <p class="mb-0 mt-2">Un hotfix corrige un bug en production, donc il doit être créé à partir de <code>main</code> (le code en production) pour corriger exactement ce qui est déployé.</p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres réponses sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A. "develop"</strong><br>
+                                                    <span class="text-muted">Faux. Develop contient les derniers changements de développement qui ne sont pas encore en production. Créer un hotfix depuis develop inclurait du code non testé en production.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>C. "feature"</strong><br>
+                                                    <span class="text-muted">Faux. Les branches feature sont pour de nouvelles fonctionnalités, pas pour des corrections urgentes.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>D. "release"</strong><br>
+                                                    <span class="text-muted">Faux. La branche release n'est pas mentionnée dans ce document comme source pour les hotfixes.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="question-item" id="q3-2">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">2</span>
+                                            <span class="question-text">Quel est l'avantage principal des Pull Requests mentionné dans le document ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q3-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">Automatiser les tests unitaires</span>
+                                            </div>
+                                            <div class="choice" data-question="q3-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">Supprimer les branches automatiquement</span>
+                                            </div>
+                                            <div class="choice" data-question="q3-2" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">Permettre la revue de code et le partage de connaissances</span>
+                                            </div>
+                                            <div class="choice" data-question="q3-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">Créer des sauvegardes automatiques du code</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q3-2" onclick="checkAnswer('q3-2')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q3-2" onclick="closeAnswer('q3-2')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q3-2">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse C : CORRECTE</h6>
+                                                <p class="mb-0">Le document indique : <em>"PRs enable code review, ensuring code quality and knowledge sharing."</em></p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres réponses sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A. "Automatiser les tests unitaires"</strong><br>
+                                                    <span class="text-muted">Faux. Les tests automatisés sont gérés par des outils CI/CD, pas par les Pull Requests.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>B. "Supprimer les branches automatiquement"</strong><br>
+                                                    <span class="text-muted">Faux. Ce n'est pas l'avantage principal des PR mentionné dans le document.</span>
+                                                </div>
+                                                <div class="wrong-answer-item">
+                                                    <strong>D. "Créer des sauvegardes automatiques"</strong><br>
+                                                    <span class="text-muted">Faux. Git est un système de versioning, pas un système de backup.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-6">
+                                    <div class="question-type english" style="font-size: 1.2rem;">
+                                        <i class="bi bi-globe"></i>
+                                        Open questions (answers in English)
+                                    </div>
+                                    
+                                    <div class="question-item" id="q3-3">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">3</span>
+                                            <span class="question-text">What is the purpose of the "develop" branch in the Git workflow described?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q3-3" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q3-3" onclick="showExpectedAnswer('q3-3')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q3-3" onclick="closeAnswer('q3-3')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q3-3">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue (Expected Answer)
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                The develop branch is an <strong>integration branch for features</strong>. It contains <strong>the latest development changes</strong>.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés :</h6>
+                                                <ul>
+                                                    <li><strong>Integration branch for features</strong></li>
+                                                    <li><strong>Contains the latest development changes</strong></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="question-item" id="q3-4">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">4</span>
+                                            <span class="question-text">Why should you never commit directly to the main branch?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q3-4" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q3-4" onclick="showExpectedAnswer('q3-4')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q3-4" onclick="closeAnswer('q3-4')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q3-4">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue (Expected Answer)
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                You should never commit directly to main because it contains <strong>production-ready code</strong>. Direct commits bypass <strong>code review</strong> and could introduce bugs.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés :</h6>
+                                                <ul>
+                                                    <li>Contains <strong>production-ready code</strong></li>
+                                                    <li>Bypass <strong>code review</strong></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== EXAM 4: JavaScript ==================== -->
+                <div class="tab-pane fade" id="exam4" role="tabpanel">
+                    <div class="exam-card fade-in">
+                        <div class="exam-header">
+                            <div class="exam-title">
+                                <i class="bi bi-filetype-js" style="color: var(--accent-orange);"></i>
+                                Épreuve 4 : JavaScript Async Programming
+                            </div>
+                            <span class="exam-badge">30 minutes</span>
+                        </div>
+                        <div class="exam-body">
+                            <div class="tech-document">
+                                <h5>📄 Asynchronous JavaScript: Promises and Async/Await</h5>
+                                <p>
+                                    JavaScript is <strong>single-threaded</strong>, meaning it can only execute one operation at a time. 
+                                    However, <strong>asynchronous programming</strong> allows non-blocking operations.
+                                </p>
+                                <p><strong>Promises:</strong></p>
+                                <p>
+                                    A <code>Promise</code> represents the eventual completion (or failure) of an asynchronous operation. 
+                                    It can be in one of three states: <strong>pending</strong> (initial state), <strong>fulfilled</strong> (operation succeeded), 
+                                    or <strong>rejected</strong> (operation failed).
+                                </p>
+                                <p><strong>Async/Await:</strong></p>
+                                <p>
+                                    The <code>async/await</code> syntax is <strong>syntactic sugar</strong> built on top of Promises. It makes asynchronous 
+                                    code look and behave like synchronous code, improving readability. An <code>async</code> function 
+                                    always returns a Promise, and <code>await</code> pauses execution until the Promise resolves.
+                                </p>
+                                <pre><code>// Using async/await
+async function getUsers() {
+    try {
+        const response = await fetch('/api/users');
+        const data = await response.json();
+        console.log(data);
+    } catch (error) {
+        console.error('Error:', error);
+    }
+}</code></pre>
+                                <p>
+                                    <strong>Error Handling:</strong> Always wrap <code>await</code> calls in <code>try/catch</code> blocks 
+                                    to handle potential errors gracefully. Unhandled Promise rejections can crash your application.
+                                </p>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="question-type french" style="font-size: 1.2rem;">
+                                        <i class="bi bi-flag"></i>
+                                        Questions fermées (réponses en français)
+                                    </div>
+                                    
+                                    <div class="question-item" id="q4-1">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">1</span>
+                                            <span class="question-text">Quels sont les trois états possibles d'une Promise selon le document ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q4-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">loading, success, error</span>
+                                            </div>
+                                            <div class="choice" data-question="q4-1" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">pending, fulfilled, rejected</span>
+                                            </div>
+                                            <div class="choice" data-question="q4-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">waiting, completed, failed</span>
+                                            </div>
+                                            <div class="choice" data-question="q4-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">start, running, finished</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q4-1" onclick="checkAnswer('q4-1')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q4-1" onclick="closeAnswer('q4-1')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q4-1">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse B : CORRECTE</h6>
+                                                <p class="mb-0">Le document précise : <em>"It can be in one of three states: pending (initial state), fulfilled (operation succeeded), or rejected (operation failed)."</em></p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A, C, D</strong> - Ce sont des termes descriptifs mais pas la terminologie officielle des Promises JavaScript.
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="question-item" id="q4-2">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">2</span>
+                                            <span class="question-text">Que retourne toujours une fonction déclarée avec async ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q4-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">Un objet</span>
+                                            </div>
+                                            <div class="choice" data-question="q4-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">undefined</span>
+                                            </div>
+                                            <div class="choice" data-question="q4-2" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">Une Promise</span>
+                                            </div>
+                                            <div class="choice" data-question="q4-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">Une fonction callback</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q4-2" onclick="checkAnswer('q4-2')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q4-2" onclick="closeAnswer('q4-2')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q4-2">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse C : CORRECTE</h6>
+                                                <p class="mb-0">Le document indique : <em>"An async function always returns a Promise"</em></p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A.</strong> Trop vague. <strong>B.</strong> Faux, retourne une Promise. <strong>D.</strong> Les callbacks sont un ancien pattern.
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-6">
+                                    <div class="question-type english" style="font-size: 1.2rem;">
+                                        <i class="bi bi-globe"></i>
+                                        Open questions (answers in English)
+                                    </div>
+                                    
+                                    <div class="question-item" id="q4-3">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">3</span>
+                                            <span class="question-text">Why is async/await considered "syntactic sugar" according to the document?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q4-3" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q4-3" onclick="showExpectedAnswer('q4-3')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q4-3" onclick="closeAnswer('q4-3')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q4-3">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                Async/await is called "syntactic sugar" because it is <strong>built on top of Promises</strong> but provides a <strong>cleaner, more readable syntax</strong> that makes async code look like sync code.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés :</h6>
+                                                <ul>
+                                                    <li><strong>Built on top of Promises</strong></li>
+                                                    <li><strong>Cleaner/more readable syntax</strong></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="question-item" id="q4-4">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">4</span>
+                                            <span class="question-text">How should you handle errors when using async/await?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q4-4" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q4-4" onclick="showExpectedAnswer('q4-4')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q4-4" onclick="closeAnswer('q4-4')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q4-4">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                Wrap <code>await</code> calls in <strong>try/catch blocks</strong> to handle errors gracefully. This prevents <strong>unhandled Promise rejections</strong> that can crash the application.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés :</h6>
+                                                <ul>
+                                                    <li>Use <strong>try/catch blocks</strong></li>
+                                                    <li>Prevent <strong>unhandled Promise rejections</strong></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== EXAM 5: Security ==================== -->
+                <div class="tab-pane fade" id="exam5" role="tabpanel">
+                    <div class="exam-card fade-in">
+                        <div class="exam-header">
+                            <div class="exam-title">
+                                <i class="bi bi-shield-lock" style="color: var(--accent-green);"></i>
+                                Épreuve 5 : Web Security Best Practices
+                            </div>
+                            <span class="exam-badge">30 minutes</span>
+                        </div>
+                        <div class="exam-body">
+                            <div class="tech-document">
+                                <h5>📄 OWASP Top 10 Web Security Vulnerabilities</h5>
+                                <p>
+                                    The <strong>OWASP</strong> publishes a list of the most critical web application security risks.
+                                </p>
+                                <p><strong>Common Vulnerabilities:</strong></p>
+                                <ul>
+                                    <li><strong>SQL Injection:</strong> Occurs when untrusted data is sent to an interpreter. 
+                                    Prevention: Use <strong>parameterized queries</strong> (prepared statements) and input validation.</li>
+                                    <li><strong>Cross-Site Scripting (XSS):</strong> Allows attackers to inject malicious scripts into web pages. 
+                                    Prevention: <strong>Escape output</strong>, use Content Security Policy (CSP), and validate/sanitize input.</li>
+                                    <li><strong>Cross-Site Request Forgery (CSRF):</strong> Forces users to execute unwanted actions on authenticated sessions. 
+                                    Prevention: Use <strong>anti-CSRF tokens</strong> and <strong>SameSite cookie attribute</strong>.</li>
+                                    <li><strong>Broken Authentication:</strong> Weak session management or credential storage. 
+                                    Prevention: Use strong password hashing (<strong>bcrypt</strong>), implement MFA.</li>
+                                </ul>
+                                <pre><code>// Secure: Using prepared statements
+$stmt = $pdo->prepare("SELECT * FROM users WHERE email = ?");
+$stmt->execute([$_POST['email']]);
+
+// XSS Prevention
+echo htmlspecialchars($userInput, ENT_QUOTES, 'UTF-8');</code></pre>
+                                <p>
+                                    <strong>Password Storage:</strong> Never store passwords in plain text. Use strong hashing algorithms 
+                                    like <code>bcrypt</code> with appropriate cost factors.
+                                </p>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="question-type french" style="font-size: 1.2rem;">
+                                        <i class="bi bi-flag"></i>
+                                        Questions fermées (réponses en français)
+                                    </div>
+                                    
+                                    <div class="question-item" id="q5-1">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">1</span>
+                                            <span class="question-text">Quelle méthode est recommandée pour prévenir les injections SQL ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q5-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">Utiliser des requêtes concaténées avec échappement manuel</span>
+                                            </div>
+                                            <div class="choice" data-question="q5-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">Désactiver les messages d'erreur SQL</span>
+                                            </div>
+                                            <div class="choice" data-question="q5-1" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">Utiliser des requêtes préparées (prepared statements)</span>
+                                            </div>
+                                            <div class="choice" data-question="q5-1" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">Chiffrer les requêtes SQL avant envoi</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q5-1" onclick="checkAnswer('q5-1')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q5-1" onclick="closeAnswer('q5-1')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q5-1">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse C : CORRECTE</h6>
+                                                <p class="mb-0">Le document indique : <em>"Prevention: Use parameterized queries (prepared statements)"</em></p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A.</strong> L'échappement manuel est dangereux et sujet aux erreurs. <strong>B.</strong> Cacher les erreurs ne prévient pas l'injection. <strong>D.</strong> Le chiffrement n'est pas une méthode de prévention des injections.
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="question-item" id="q5-2">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">2</span>
+                                            <span class="question-text">Quel algorithme de hachage est recommandé pour les mots de passe ?</span>
+                                        </div>
+                                        <div class="choices">
+                                            <div class="choice" data-question="q5-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">A</span>
+                                                <span class="choice-text">MD5</span>
+                                            </div>
+                                            <div class="choice" data-question="q5-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">B</span>
+                                                <span class="choice-text">SHA1</span>
+                                            </div>
+                                            <div class="choice" data-question="q5-2" data-correct="true" onclick="selectChoice(this)">
+                                                <span class="choice-letter">C</span>
+                                                <span class="choice-text">bcrypt</span>
+                                            </div>
+                                            <div class="choice" data-question="q5-2" data-correct="false" onclick="selectChoice(this)">
+                                                <span class="choice-letter">D</span>
+                                                <span class="choice-text">Base64</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q5-2" onclick="checkAnswer('q5-2')">
+                                                <i class="bi bi-check2-circle me-1"></i>Vérifier ma réponse
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q5-2" onclick="closeAnswer('q5-2')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="explanation-box" id="exp-q5-2">
+                                            <div class="explanation-header">
+                                                <i class="bi bi-lightbulb-fill"></i>
+                                                Explication détaillée
+                                            </div>
+                                            <div class="correct-answer-box">
+                                                <h6><i class="bi bi-check-circle-fill"></i> Réponse C : CORRECTE</h6>
+                                                <p class="mb-0">Le document recommande : <em>"Use strong password hashing (bcrypt)"</em></p>
+                                            </div>
+                                            <div class="wrong-answers-box">
+                                                <h6><i class="bi bi-x-circle-fill"></i> Pourquoi les autres sont incorrectes</h6>
+                                                <div class="wrong-answer-item">
+                                                    <strong>A.</strong> MD5 est obsolète et cassé. <strong>B.</strong> SHA1 est trop rapide. <strong>D.</strong> Base64 n'est PAS du hachage, c'est un encodage réversible!
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-6">
+                                    <div class="question-type english" style="font-size: 1.2rem;">
+                                        <i class="bi bi-globe"></i>
+                                        Open questions (answers in English)
+                                    </div>
+                                    
+                                    <div class="question-item" id="q5-3">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">3</span>
+                                            <span class="question-text">What is XSS and how can you prevent it according to the document?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q5-3" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q5-3" onclick="showExpectedAnswer('q5-3')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q5-3" onclick="closeAnswer('q5-3')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q5-3">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                <strong>XSS (Cross-Site Scripting)</strong> allows attackers to <strong>inject malicious scripts into web pages</strong>.<br><br>
+                                                Prevention: <strong>Escape output</strong>, use <strong>Content Security Policy (CSP)</strong>, and <strong>validate/sanitize input</strong>.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés :</h6>
+                                                <ul>
+                                                    <li>Definition: <strong>inject malicious scripts</strong></li>
+                                                    <li>Prevention: <strong>Escape output, CSP, validate input</strong></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="question-item" id="q5-4">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <span class="question-number">4</span>
+                                            <span class="question-text">What is CSRF and what are two methods to prevent it?</span>
+                                        </div>
+                                        <textarea class="answer-textarea" id="answer-q5-4" placeholder="Write your answer in English..."></textarea>
+                                        <div class="mt-3 buttons-group">
+                                            <button class="btn-check-answer" id="btn-show-q5-4" onclick="showExpectedAnswer('q5-4')">
+                                                <i class="bi bi-eye me-1"></i>Voir la réponse attendue
+                                            </button>
+                                            <button class="btn-close-answer" id="btn-close-q5-4" onclick="closeAnswer('q5-4')">
+                                                <i class="bi bi-x-circle me-1"></i>Fermer
+                                            </button>
+                                        </div>
+                                        <div class="expected-answer" id="exp-q5-4">
+                                            <div class="expected-answer-header">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                Réponse attendue
+                                            </div>
+                                            <div class="expected-answer-text">
+                                                <strong>CSRF (Cross-Site Request Forgery)</strong> <strong>forces users to execute unwanted actions on authenticated sessions</strong>.<br><br>
+                                                Prevention: <strong>1) anti-CSRF tokens</strong> and <strong>2) SameSite cookie attribute</strong>.
+                                            </div>
+                                            <div class="key-elements">
+                                                <h6><i class="bi bi-key me-1"></i>Éléments clés :</h6>
+                                                <ul>
+                                                    <li>Definition: <strong>forces unwanted actions</strong></li>
+                                                    <li>Prevention: <strong>anti-CSRF tokens + SameSite cookie</strong></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vocabulaire Section -->
+    <section class="section" id="vocabulaire">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="background: rgba(236, 72, 153, 0.15); border-color: rgba(236, 72, 153, 0.3); color: var(--accent-pink); font-size: 1.3rem;">
+                    <i class="bi bi-book me-1"></i>Référence
+                </span>
+                <h2 class="section-title">Vocabulaire technique essentiel</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-6 fade-in">
+                    <div class="glass-card h-100">
+                        <h3 class="mb-3"><i class="bi bi-code-slash me-2" style="color: var(--accent-blue);"></i>Development</h3>
+                        <div class="table-responsive">
+                            <table class="vocab-table">
+                                <thead><tr><th>English</th><th>Français</th></tr></thead>
+                                <tbody>
+                                    <tr><td><code>variable</code></td><td>variable</td></tr>
+                                    <tr><td><code>function</code></td><td>fonction</td></tr>
+                                    <tr><td><code>array</code></td><td>tableau</td></tr>
+                                    <tr><td><code>loop</code></td><td>boucle</td></tr>
+                                    <tr><td><code>callback</code></td><td>fonction de rappel</td></tr>
+                                    <tr><td><code>scope</code></td><td>portée</td></tr>
+                                    <tr><td><code>return value</code></td><td>valeur de retour</td></tr>
+                                    <tr><td><code>inheritance</code></td><td>héritage</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 fade-in">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-3"><i class="bi bi-database me-2" style="color: var(--accent-cyan);"></i>Database</h4>
+                        <div class="table-responsive">
+                            <table class="vocab-table">
+                                <thead><tr><th>English</th><th>Français</th></tr></thead>
+                                <tbody>
+                                    <tr><td><code>query</code></td><td>requête</td></tr>
+                                    <tr><td><code>table</code></td><td>table</td></tr>
+                                    <tr><td><code>row / record</code></td><td>ligne / enregistrement</td></tr>
+                                    <tr><td><code>primary key</code></td><td>clé primaire</td></tr>
+                                    <tr><td><code>foreign key</code></td><td>clé étrangère</td></tr>
+                                    <tr><td><code>join</code></td><td>jointure</td></tr>
+                                    <tr><td><code>index</code></td><td>index</td></tr>
+                                    <tr><td><code>constraint</code></td><td>contrainte</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 fade-in">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-3"><i class="bi bi-shield-lock me-2" style="color: var(--accent-green);"></i>Security</h4>
+                        <div class="table-responsive">
+                            <table class="vocab-table">
+                                <thead><tr><th>English</th><th>Français</th></tr></thead>
+                                <tbody>
+                                    <tr><td><code>authentication</code></td><td>authentification</td></tr>
+                                    <tr><td><code>authorization</code></td><td>autorisation</td></tr>
+                                    <tr><td><code>encryption</code></td><td>chiffrement</td></tr>
+                                    <tr><td><code>hashing</code></td><td>hachage</td></tr>
+                                    <tr><td><code>vulnerability</code></td><td>vulnérabilité</td></tr>
+                                    <tr><td><code>token</code></td><td>jeton</td></tr>
+                                    <tr><td><code>sanitize</code></td><td>assainir</td></tr>
+                                    <tr><td><code>validate</code></td><td>valider</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 fade-in">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-3"><i class="bi bi-diagram-3 me-2" style="color: var(--accent-orange);"></i>API & Architecture</h4>
+                        <div class="table-responsive">
+                            <table class="vocab-table">
+                                <thead><tr><th>English</th><th>Français</th></tr></thead>
+                                <tbody>
+                                    <tr><td><code>endpoint</code></td><td>point d'accès</td></tr>
+                                    <tr><td><code>request</code></td><td>requête</td></tr>
+                                    <tr><td><code>response</code></td><td>réponse</td></tr>
+                                    <tr><td><code>payload</code></td><td>charge utile</td></tr>
+                                    <tr><td><code>header</code></td><td>en-tête</td></tr>
+                                    <tr><td><code>middleware</code></td><td>intergiciel (action entre bdd et application)</td></tr>
+                                    <tr><td><code>deployment</code></td><td>déploiement</td></tr>
+                                    <tr><td><code>server-side</code></td><td>côté serveur</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <i class="bi bi-translate" style="font-size: 1.25rem; color: var(--accent-purple);"></i>
+                        <span style="font-weight: 700; background: var(--gradient-accent); background-clip: text; -webkit-text-fill-color: transparent;">Anglais technique DWWM</span>
+                    </div>
+                    <p class="text-white small mb-0">
+                        Entraînement au questionnaire professionnel • 70h • Niveau B1 CECRL
+                    </p>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <p class="text-white small mb-0">
+                        © 2026 MODE 83 • Conforme au référentiel RNCP37674
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/script.js"></script>
+    
+    <script>
+        // Tout le code JavaScript personnalisé se trouve dans script.js
+    </script>
+</body>
+</html>
